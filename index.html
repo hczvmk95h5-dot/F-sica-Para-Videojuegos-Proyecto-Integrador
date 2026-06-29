@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Física para Videojuegos - Semana 2</title>
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        #info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+
+            padding: 12px;
+
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+
+            border-radius: 8px;
+
+            user-select: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="info">
+    <strong>Semana 3 - Colisiones</strong><br><br>
+
+    W A S D : Movimiento<br>
+    Espacio : Salto<br><br>
+
+    1 : Colisión elástica<br>
+    2 : Colisión parcial<br>
+    3 : Colisión inelástica<br><br>
+
+    Cubo rojo = masa 1<br>
+    Cubo azul = masa 3
+</div>
+
+    <script type="module" src="./main.js"></script>
+
+</body>
+</html>
